@@ -2,7 +2,16 @@
 
 ## Phase 1
 
-## Work completed/ In Progress:
+## Work completed
+
+### Angular-CLI: Upgrade Angular-CLI version from 5 to 7 [#125](https://github.com/Cloud-CV/EvalAI-ngx/pull/125#issue-268552574)
+- Project has been upgraded to latest angular-cli version.
+- Required config files has been updated according to the latest version.
+- Angular version related bug present in api.service.ts has been removed.
+
+### Visible scroll-top button and smooth scroll on privacy-policy page [#111](https://github.com/Cloud-CV/EvalAI-ngx/pull/111#issue-261875265)
+
+## In Progress:
 
 #### Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139#issue-285628609)
 - Modified login and signup components to make UI similar to current evalAI UI.
