@@ -10,6 +10,28 @@
 - Angular version related bug present in api.service.ts has been removed.
 
 ### Visible scroll-top button and smooth scroll on privacy-policy page [#111](https://github.com/Cloud-CV/EvalAI-ngx/pull/111#issue-261875265)
+**For issue 106:**
+- Added Z index value to the scroll top button.
+- Reduce the z-index valu of the footer to 0.
+- Implemented smooth scroll for scroll top button.
+- Made the main content scroll smoothly on clicking nav content.
+
+![Screenshot (40)](https://user-images.githubusercontent.com/17106489/54498313-d5267700-492b-11e9-8583-6583d6b7eaba.png)
+
+**For issue 107:**
+- Added the scroll bar in the nav container of privacy policy page.
+- CSS property max-height has been added in the nav container div.
+
+![Screenshot (44)](https://user-images.githubusercontent.com/17106489/54882104-af91f400-4e7c-11e9-8fb6-24533fbca0cc.png)
+
+- Added smooth scroll for scroll-top button
+![evalai_edit_0](https://user-images.githubusercontent.com/17106489/54697673-f669ac00-4b53-11e9-9f5c-4499256d1bbb.gif)
+
+- Added smooth scroll for the nav content.
+![cloudcv](https://user-images.githubusercontent.com/17106489/54855549-d76a4600-4d1c-11e9-8129-92275327123f.gif)
+
+
+***
 
 ## In Progress:
 
@@ -61,7 +83,3 @@
 ![Screenshot from 2019-06-16 10-49-36](https://user-images.githubusercontent.com/17106489/59566010-0b0cf180-9028-11e9-8790-246b4a60b7ec.png)
 
 ![Screenshot from 2019-06-16 10-49-54](https://user-images.githubusercontent.com/17106489/59566014-1233ff80-9028-11e9-9c73-94c7cce96d5b.png)
-
-
-
-
