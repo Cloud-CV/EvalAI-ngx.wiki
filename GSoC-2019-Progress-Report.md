@@ -5,9 +5,10 @@
 ## Work completed
 
 ### Angular-CLI: Upgrade Angular-CLI version from 5 to 7 [#125](https://github.com/Cloud-CV/EvalAI-ngx/pull/125#issue-268552574)
-- Project has been upgraded to latest angular-cli version.
-- Required config files has been updated according to the latest version.
+- The project has been upgraded to latest angular-CLI version.
+- Required config files have been updated according to the latest version.
 - Angular version related bug present in api.service.ts has been removed.
+- The test cases have been modified to solve the issues of fake routing.
 
 ### Visible scroll-top button and smooth scroll on privacy-policy page [#111](https://github.com/Cloud-CV/EvalAI-ngx/pull/111#issue-261875265)
 **For issue 106:**
